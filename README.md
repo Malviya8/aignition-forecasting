@@ -110,15 +110,6 @@ back to offline heuristic with no key.
 
 ---
 
-## Status
-
-| Step | Status |
-|------|--------|
-| S0–S6 Build + demo | Complete |
-| S7 Docs + submission package | Complete |
-| TEST evaluate snapshot | Complete (`docs/evaluation_snapshot.json`) |
-
----
 
 ## For reviewers (60 seconds)
 
@@ -129,8 +120,3 @@ back to offline heuristic with no key.
 
 ---
 
-## Submission
-
-Email **public GitHub URL**, the exact `./run.sh ...` command, and team details to  
-`sunitha.k@netelixir.us` by **19 July 2026, 10:00 PM IST**.  
-Template: [`docs/SUBMISSION_EMAIL.md`](docs/SUBMISSION_EMAIL.md).
